@@ -1,0 +1,109 @@
+{
+    "file_type_rules": {
+        "Documents": {
+            "extensions": [
+                ".pdf",
+                ".doc",
+                ".docx",
+                ".txt",
+                ".rtf",
+                ".odt"
+            ],
+            "destination": "Documents/Files"
+        },
+        "Images": {
+            "extensions": [
+                ".jpg",
+                ".jpeg",
+                ".png",
+                ".gif",
+                ".bmp",
+                ".tiff",
+                ".svg"
+            ],
+            "destination": "Pictures/Organized"
+        },
+        "Videos": {
+            "extensions": [
+                ".mp4",
+                ".avi",
+                ".mov",
+                ".wmv",
+                ".flv",
+                ".mkv"
+            ],
+            "destination": "Videos/Organized"
+        },
+        "Audio": {
+            "extensions": [
+                ".mp3",
+                ".wav",
+                ".flac",
+                ".aac",
+                ".wma"
+            ],
+            "destination": "Music/Organized"
+        },
+        "Archives": {
+            "extensions": [
+                ".zip",
+                ".rar",
+                ".7z",
+                ".tar",
+                ".gz"
+            ],
+            "destination": "Documents/Archives"
+        },
+        "Executables": {
+            "extensions": [
+                ".exe",
+                ".msi",
+                ".deb",
+                ".dmg",
+                ".app"
+            ],
+            "destination": "Downloads/Software"
+        },
+        "Spreadsheets": {
+            "extensions": [
+                ".xls",
+                ".xlsx",
+                ".csv",
+                ".ods"
+            ],
+            "destination": "Documents/Spreadsheets"
+        },
+        "Presentations": {
+            "extensions": [
+                ".ppt",
+                ".pptx",
+                ".odp"
+            ],
+            "destination": "Documents/Presentations"
+        }
+    },
+    "name_pattern_rules": {
+        "Screenshots": {
+            "patterns": [
+                "screenshot",
+                "screen shot",
+                "capture"
+            ],
+            "destination": "Pictures/Screenshots"
+        },
+        "Downloads": {
+            "patterns": [
+                "download",
+                "temp",
+                "tmp"
+            ],
+            "destination": "Downloads/Temp"
+        }
+    },
+    "special_folders": {
+        "create_unsure_folder": true,
+        "unsure_folder_name": "Needs_Review",
+        "create_duplicates_folder": true,
+        "duplicates_folder_name": "Duplicates"
+    }
+}
